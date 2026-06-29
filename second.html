@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no,
+          initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Advokat</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./src/style/style.css">
+</head>
+<body>
+
+<main>
+    <section class="home">
+        <div class="container">
+
+            <div class="home__top">
+
+                <h1 class="home__title">
+                    <img src="./src/assets/home-Logo.svg" alt="Адвокат красулин и партнеры">
+                </h1>
+
+                <div class="home__burger">
+                    <div class="home__burger-line"></div>
+                </div>
+            </div>
+
+            <h2 class="home__title">
+                Команда адвокатов <br>
+                <span class="home__title-gold">
+                    по уголовным <br>
+                и гражданским <br>
+                делам
+                </span>
+            </h2>
+
+            <p class="home__text">для юридических лиц, ИП и граждан</p>
+
+            <div class="home__end">
+                <div class="home__contact">
+                    <p class="home__contact-text">Нужна помощь профессионалов? Звоните!</p>
+                    <a href="#" class="home__contact-num">8 (950) 555-02-33</a>
+                    <br>
+                    <button class="button">Получить консультацию</button>
+                </div>
+
+                <div class="home__people">
+                    <p class="home__people-name">Красулин Иван Андреевич</p>
+                    <p class="home__people-name">Красулин Иван Андреевич</p>
+                    <p class="home__people-name">Красулин Иван Андреевич</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <header class="header">
+        <div class="container">
+            <nav class="header__nav">
+                <a href="./index.html" class="header__nav-text">Главная</a>
+                <a href="#direction" class="header__nav-text">Направления</a>
+                <a href="#" class="header__nav-text">Стоимость</a>
+                <a href="#jobs" class="header__nav-text">Практика</a>
+                <a href="#result" class="header__nav-text">Результаты</a>
+                <a href="#" class="header__nav-text">Статьи</a>
+                <a href="#" class="header__nav-text">Контакты</a>
+                <a href="#" class="header__nav-text">
+                    <img src="./src/assets/header-loupe.svg" alt="">
+                </a>
+
+            </nav>
+        </div>
+    </header>
+
+    <section class="mp3">
+        <div class="container">
+            <audio style="width: 600px; background-color: red; color: blue" controls autoplay>
+                <source src="src/assets/mp3/Kali%20Uchis%20-%20Telepatía.mp3">
+            </audio>
+        </div>
+    </section>
+    
+    <section class="accordeon">
+        <div class="container">
+            <button class="accordion">Секция 1</button>
+            <div class="panel">
+                <p>Lorem ipsum...</p>
+            </div>
+
+            <button class="accordion">Секция 2</button>
+            <div class="panel">
+                <p>Lorem ipsum...</p>
+            </div>
+
+            <button class="accordion">Секция 3</button>
+            <div class="panel">
+                <p>Lorem ipsum...</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <video style="width: 350px" autoplay muted loop controls src="./src/assets/video_2026-06-26_15-40-58.mp4"></video>
+        </div>
+    </section>
+
+
+
+</main>
+
+<div class="overlay">
+    <div class="popup">
+        <img class="popup__image" src="./src/assets/home-Logo.svg" alt="">
+
+        <form class="popup__form" action="">
+
+            <h2 class="popup__title">Заполните форму <br>
+                мы свяжемся с вами в ближайшее время</h2>
+
+            <div class="popup__row">
+                <label class="popup__label">
+                    <input class="popup__input" type="text">
+                </label>
+                <label class="popup__label">
+                    <input class="popup__input" type="text">
+                </label>
+                <label class="popup__label">
+                    <input class="popup__input" type="text">
+                </label>
+            </div>
+
+            <div class="popup__end">
+                <label class="popup__check">
+                    <input class="popup__checkbox" type="checkbox">
+                    <span class="popup__text">
+                        С соглашением о персональных данных ознакомлен и согласен
+                    </span>
+                </label>
+            </div>
+
+            <button class="button button-Close">Получить консультацию</button>
+
+        </form>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="src/js/script.js"></script>
+</body>
+</html>

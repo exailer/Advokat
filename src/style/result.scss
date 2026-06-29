@@ -1,0 +1,62 @@
+.result{
+  padding: 96px 0 128px;
+  background: url("../assets/direction-bg.png")
+  center/cover, no-repeat,
+  linear-gradient(309deg,rgba(23, 33, 65, 1) 0%,
+                  rgba(47, 86, 145, 1) 50%,
+                  rgba(23, 33, 65, 1) 100%);
+
+  &__title{
+    color: $Gold;
+    font-family: Merriweather, sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  &__subtitle{
+    color: white;
+    font-family: Roboto, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 170%;
+    text-align: center;
+    margin-bottom: 118px;
+  }
+
+  &__content{
+    padding: 84px 100px;
+    background: white;
+    border-radius: 30px;
+  }
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swiper-scrollbar-drag{
+  background: rgba(47, 86, 145, 1);
+}
+
+.result__scrollbar{
+  opacity: 100%!important;
+}

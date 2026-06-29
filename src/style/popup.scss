@@ -1,0 +1,75 @@
+.overlay{
+  width: 100%;
+  height: 100vh;
+  background: #00000099;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  justify-content: center;
+  align-items: center;
+  display: none;
+}
+
+.popup{
+  background: white;
+  padding: 52px 70px 67px;
+  border-radius: 20px;
+  display: flex;
+  column-gap: 49px;
+
+  &__image{
+    background: #00000099;
+  }
+
+  &__title{
+    color: rgba(47, 86, 145, 1);
+    font-family: Merriweather, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+  }
+
+  &__row{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 24px 0;
+    row-gap: 27px;
+    column-gap: 24px;
+  }
+
+  &__label{
+    width: calc(50% - 12px);
+    &:last-child{
+      width: 100%;
+    }
+  }
+
+  &__input{
+    width: 100%;
+    height: 56px;
+    border: 1px solid gold;
+  }
+
+  &__end{
+    margin-bottom: 20px;
+  }
+
+  &__check{
+    display: flex;
+    align-items: center;
+    column-gap: 12px;
+  }
+
+  &__checkbox{
+    width: 24px;
+    height: 24px;
+  }
+
+  &__text{
+    color: rgba(111, 115, 125, 1);
+    font-family: Roboto, sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    text-decoration: 1px solid underline rgba(111, 115, 125, 1);
+  }
+}

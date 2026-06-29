@@ -1,0 +1,59 @@
+.direction{
+  padding: 32px 83px;
+    background: url("../assets/direction-bg.png")
+    center/cover, no-repeat,
+    linear-gradient(309deg,rgba(23, 33, 65, 1) 0%,
+                    rgba(47, 86, 145, 1) 50%,
+                    rgba(23, 33, 65, 1) 100%);
+
+
+  &__title{
+    color: $Gold;
+    font-family: Merriweather, sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  &__wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px 20px;
+    margin-bottom: 30px;
+  }
+
+  &__btn{
+    padding: 18px 28px;
+    border: 2px solid white;
+    border-radius: 60px;
+    background: transparent;
+
+    color: white;
+    font-family: Roboto,sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    transition: .3s;
+
+    &:hover{
+      color: $Gold;
+      border: 2px solid $Gold;
+      transition: .3s;
+    }
+  }
+
+  &__content{
+    width: 100%;
+    height: 572px;
+  }
+}
+
+.tab-btn-active {
+  pointer-events: none;
+  color: $Gold;
+  border: 2px solid $Gold;
+}
+
+.tab-pane:not(.tab-pane-show) {
+  display: none;
+}
