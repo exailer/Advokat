@@ -257,7 +257,13 @@ $Gold: rgba(216, 171, 104, 1);
   }
 }
 
-/* Стиль кнопок, которые используются, чтобы открыть и закрыть панель аккордеона */
+@media (max-width: 900px) {
+  .jobs__wrapper{
+    flex-direction: column;
+    row-gap: 22px;
+  }
+}
+
 .accordion {
   background-color: #eee;
   color: #444;
@@ -270,12 +276,10 @@ $Gold: rgba(216, 171, 104, 1);
   transition: 0.4s;
 }
 
-/* Добавьте цвет фона к кнопке, если она нажата (добавьте класс .active с помощью JS) и при наведении на нее указателя мыши (наведите курсор мыши) */
 .active, .accordion:hover {
   background-color: #ccc;
 }
 
-/* Стиль панели аккордеона. Примечание: по умолчанию скрыто */
 .panel {
   padding: 0 18px;
   background-color: white;
